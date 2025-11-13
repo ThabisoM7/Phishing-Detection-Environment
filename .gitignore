@@ -1,0 +1,32 @@
+# Environment and secrets
+.env
+.env.*
+# Virtual environments
+venv/
+.venv/
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+# Pytest / cache
+.pytest_cache/
+# Jupyter
+.ipynb_checkpoints/
+# OS files
+.DS_Store
+Thumbs.db
+# Editor/IDE
+.vscode/
+.idea/
+# Model artifacts / large files
+models/
+*.ckpt
+*.pth
+*.bin
+*.pt
+# Logs and DBs
+*.log
+*.sqlite3
+# Other
+*.cache
