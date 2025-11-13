@@ -13,11 +13,6 @@ docker build -t phishing-scanner:latest .
 # Run
 docker run --rm -p 8000:8000 --name phishing-scanner phishing-scanner:latest
 
-# OR with environment variables...use HF Inference API instead of local model
-docker run --rm -p 8000:8000 \
-  -e USE_HF_INFERENCE_API=true \
-  -e HF_API_TOKEN="hf_XXXXXXXXXXXXXXXX" \
-  --name phishing-scanner-hf phishing-scanner:latest
 
 # Development with docker-compose
 cp .env.example .env
